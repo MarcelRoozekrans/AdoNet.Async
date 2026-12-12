@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/MarcelRoozekrans/AdoNet.Async/compare/v2.0.0...v2.0.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** split .NET runtime packages per target framework ([e108a43](https://github.com/MarcelRoozekrans/AdoNet.Async/commit/e108a43aefa5752021ad3bee0d346fe0ed54c255))
+
 ## [2.0.0](https://github.com/MarcelRoozekrans/AdoNet.Async/compare/v1.6.1...v2.0.0) (2026-11-23)
 
 
